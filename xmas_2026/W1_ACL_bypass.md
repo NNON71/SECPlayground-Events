@@ -1,8 +1,12 @@
 ---
 tags:
   - web_application
-  - bypass
+  - nginx
+  - reverse-proxy
+  - acl-bypass
+  - ctf
 ---
+#BloodyXmas2026
 # W1 - Simple ACL from Half Year CTF 2024
 >We protect our admin panel with an Nginx reverse proxy. Every request goes to the app on port 3000, except `/admin`, which is blocked:
 ```
